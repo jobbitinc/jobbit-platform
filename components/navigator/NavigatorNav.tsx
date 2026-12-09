@@ -10,7 +10,7 @@ function NavLogoLink() {
   return (
     <Link href={APP_HOME_PATH} className="nav-logo" aria-label="jobbit home">
       <Image
-        src="/logo.png"
+        src="/logo-dark.png"
         alt=""
         width={240}
         height={48}
@@ -25,7 +25,7 @@ export function NavigatorNav() {
   const pathname = usePathname();
   const { user, openAuth, logout } = useCareer();
 
-  if (pathname?.startsWith("/navigator/quiz")) {
+  if (pathname?.startsWith("/navigator/quiz") || pathname?.startsWith("/navigator/chat")) {
     return (
       <nav className="nv-nav">
         <NavLogoLink />
@@ -48,7 +48,7 @@ export function NavigatorNav() {
           >
             How It Works
           </button>
-          <Link href="/navigator/quiz" className="btn-primary btn-cta-match nav-btn-match">
+          <Link href="/navigator/chat" className="btn-primary btn-cta-match nav-btn-match">
             Find My Match →
           </Link>
         </div>
@@ -80,7 +80,7 @@ export function NavigatorNav() {
         </div>
       ) : null}
       {pathname === "/navigator/login" ? (
-        <Link href="/navigator/quiz" className="btn-primary btn-cta-match nav-btn-match">
+        <Link href="/navigator/chat" className="btn-primary btn-cta-match nav-btn-match">
           Find My Match →
         </Link>
       ) : null}

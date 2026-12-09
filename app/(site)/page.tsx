@@ -109,19 +109,19 @@ export default function HomePage() {
       />
 
       {/* Hero */}
-      <section className="relative overflow-hidden bg-ink pb-40 pt-32 text-white sm:pt-40 lg:pb-48">
-        <div className="site-grid-bg absolute inset-0" aria-hidden />
-        <div className="site-glow absolute -right-40 -top-40 h-[34rem] w-[34rem] rounded-full bg-electric/60" aria-hidden />
-        <div className="site-glow absolute -left-32 top-1/3 h-96 w-96 rounded-full bg-violet/40" aria-hidden />
+      <section className="relative overflow-hidden bg-white pb-40 pt-32 text-ink sm:pt-40 lg:pb-48">
+        <div className="site-grid-bg-light absolute inset-0" aria-hidden />
+        <div className="site-glow absolute -right-40 -top-40 h-[34rem] w-[34rem] rounded-full bg-electric/25" aria-hidden />
+        <div className="site-glow absolute -left-32 top-1/3 h-96 w-96 rounded-full bg-lime/20" aria-hidden />
         <div className="site-glow absolute bottom-0 right-1/4 h-72 w-72 rounded-full bg-lime/25" aria-hidden />
         <Container className="relative">
           <div className="grid items-center gap-16 lg:grid-cols-[1.1fr_1fr]">
             <div className="site-fade-up">
-              <Eyebrow tone="dark">AI-powered career readiness</Eyebrow>
+              <Eyebrow tone="light">AI-powered career readiness</Eyebrow>
               <h1 className="mt-6 font-display text-[2.6rem] font-bold leading-[1.02] tracking-tight text-balance sm:text-6xl lg:text-7xl">
                 Every student deserves a <span className="site-text-gradient">clear path</span> to a great career.
               </h1>
-              <p className="mt-7 max-w-xl text-lg leading-relaxed text-white/70 text-pretty sm:text-xl">
+              <p className="mt-7 max-w-xl text-lg leading-relaxed text-slate-ink text-pretty sm:text-xl">
                 Jobbit helps high school students and emerging talent discover career pathways, understand their
                 skills, and prepare for the workforce, while connecting schools, employers, and workforce partners to
                 the next generation of talent.
@@ -130,10 +130,10 @@ export default function HomePage() {
                 <ButtonLink href={JOBBIT_APP_URL} variant="lime" size="lg" icon="external">
                   Explore Jobbit
                 </ButtonLink>
-                <ButtonLink href="/contact?intent=demo" variant="white" size="lg">
+                <ButtonLink href="/contact?intent=demo" variant="blue" size="lg">
                   Request a Demo
                 </ButtonLink>
-                <ButtonLink href="/contact?intent=partnership" variant="outline-light" size="lg">
+                <ButtonLink href="/contact?intent=partnership" variant="outline-dark" size="lg">
                   Partner With Jobbit
                 </ButtonLink>
               </div>
@@ -255,16 +255,16 @@ export default function HomePage() {
       </section>
 
       {/* Why it matters */}
-      <section className="relative overflow-hidden bg-ink py-20 text-white sm:py-28">
-        <div className="site-grid-bg absolute inset-0" aria-hidden />
+      <section className="relative overflow-hidden bg-white py-20 text-ink sm:py-28">
+        <div className="site-grid-bg-light absolute inset-0" aria-hidden />
         <div className="site-glow absolute -left-40 bottom-0 h-96 w-96 rounded-full bg-electric/50" aria-hidden />
         <Container className="relative">
           <SectionHeading
-            tone="dark"
+            tone="light"
             eyebrow="Why it matters"
             title={
               <>
-                The world of work is changing. <span className="text-lime">Career readiness has to change with it.</span>
+                The world of work is changing. <span className="text-lime-deep">Career readiness has to change with it.</span>
               </>
             }
             description="Young people are being asked to make major decisions about their future, often without ever seeing what's possible."
@@ -288,10 +288,10 @@ export default function HomePage() {
               },
             ].map((item, i) => (
               <Reveal key={item.n} delay={i * 0.08}>
-                <div className="h-full rounded-3xl border border-white/10 bg-white/[0.03] p-7">
-                  <span className="font-mono-ui text-sm text-lime">{item.n}</span>
+                <div className="h-full rounded-3xl border border-line bg-mist p-7">
+                  <span className="font-mono-ui text-sm text-lime-deep">{item.n}</span>
                   <h3 className="mt-4 font-display text-xl font-semibold">{item.title}</h3>
-                  <p className="mt-3 text-[15px] leading-relaxed text-white/65">{item.text}</p>
+                  <p className="mt-3 text-[15px] leading-relaxed text-slate-ink">{item.text}</p>
                 </div>
               </Reveal>
             ))}

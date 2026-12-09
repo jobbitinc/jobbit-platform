@@ -35,7 +35,7 @@ function CtaPair({ size = "default" }: { size?: "default" | "nav" }) {
       >
         How It Works
       </button>
-      <Link href="/navigator/quiz" className={matchClass}>
+      <Link href="/navigator/chat" className={matchClass}>
         Find My Match →
       </Link>
     </>
@@ -85,7 +85,7 @@ export function NavigatorLanding() {
             <span className="hv-header-title">jobbitapp.com</span>
           </div>
           <div className="hv-body">
-            <div className="hv-dash-greeting" style={{ fontSize: 18, fontWeight: 700, color: "#fff", marginBottom: 4 }}>
+            <div className="hv-dash-greeting" style={{ fontSize: 18, fontWeight: 700, color: "var(--text)", marginBottom: 4 }}>
               Hey Alex 👋
             </div>
             <div style={{ fontSize: 12, color: "var(--text-3)", marginBottom: 14 }}>Ready to build your future?</div>

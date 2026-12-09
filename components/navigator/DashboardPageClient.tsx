@@ -169,7 +169,7 @@ export function DashboardPageClient() {
 
         <div className="dash-featured-card">
           <div className="featured-tag">Recommended for you</div>
-          <div style={{ fontSize: 22, fontWeight: 700, color: "#fff" }}>
+          <div style={{ fontSize: 22, fontWeight: 700, color: "var(--text)" }}>
             {featured.emoji} {featured.trade}
           </div>
           <div style={{ fontSize: 13, color: "var(--lime)", marginTop: 6 }}>High demand · Great pay</div>
@@ -190,7 +190,7 @@ export function DashboardPageClient() {
               onClick={() => setActiveTradeTab(i)}
             >
               <span>
-                <strong style={{ color: "#fff" }}>
+                <strong style={{ color: "var(--text)" }}>
                   {i + 1}. {m.emoji} {m.trade}
                 </strong>
                 <span style={{ display: "block", fontSize: 13, color: "var(--text-3)", marginTop: 2 }}>

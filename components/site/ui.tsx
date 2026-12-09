@@ -65,10 +65,11 @@ export function SectionHeading({
   );
 }
 
-type ButtonVariant = "lime" | "dark" | "outline-light" | "outline-dark" | "white";
+type ButtonVariant = "lime" | "blue" | "dark" | "outline-light" | "outline-dark" | "white";
 
 const buttonVariants: Record<ButtonVariant, string> = {
   lime: "bg-lime text-ink hover:bg-[#a9ee2c] shadow-[0_10px_30px_-10px_rgba(151,224,26,0.7)]",
+  blue: "bg-electric text-white hover:bg-[#2459e0] shadow-[0_10px_30px_-10px_rgba(47,107,255,0.6)]",
   dark: "bg-ink text-white hover:bg-ink-3",
   white: "bg-white text-ink hover:bg-lime-soft",
   "outline-light": "border border-white/25 text-white hover:border-white/60 hover:bg-white/5",
