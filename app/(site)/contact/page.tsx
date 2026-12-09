@@ -30,16 +30,16 @@ export default async function ContactPage({
 
   return (
     <>
-      <section className="relative overflow-hidden bg-ink pb-40 pt-36 text-white sm:pt-44">
-        <div className="site-grid-bg absolute inset-0" aria-hidden />
+      <section className="relative overflow-hidden bg-white pb-40 pt-36 text-ink sm:pt-44">
+        <div className="site-grid-bg-light absolute inset-0" aria-hidden />
         <div className="site-glow absolute -right-32 -top-24 h-[28rem] w-[28rem] rounded-full bg-electric/50" aria-hidden />
         <div className="site-glow absolute -bottom-20 left-10 h-72 w-72 rounded-full bg-lime/25" aria-hidden />
         <Container className="relative">
-          <Eyebrow tone="dark">Request a demo · Partnership inquiry</Eyebrow>
+          <Eyebrow tone="light">Request a demo · Partnership inquiry</Eyebrow>
           <h1 className="mt-6 max-w-3xl font-display text-4xl font-bold leading-[1.04] tracking-tight text-balance sm:text-5xl lg:text-6xl">
             Let&apos;s talk about what Jobbit can do <span className="site-text-gradient">for you.</span>
           </h1>
-          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/70">
+          <p className="mt-6 max-w-2xl text-lg leading-relaxed text-slate-ink">
             Tell us a little about yourself and your organization, and our team will follow up to schedule a demo or
             partnership conversation.
           </p>
@@ -98,14 +98,14 @@ export default async function ContactPage({
                 </dl>
               </div>
 
-              <div className="relative overflow-hidden rounded-[2rem] bg-ink p-7 text-white sm:p-8">
+              <div className="relative overflow-hidden rounded-[2rem] bg-white p-7 text-ink sm:p-8">
                 <div className="site-glow absolute -right-10 -top-10 h-40 w-40 rounded-full bg-lime/40" aria-hidden />
                 <div className="relative">
                   <span className="inline-flex h-10 w-10 items-center justify-center rounded-xl bg-lime text-ink">
                     <Compass size={20} />
                   </span>
                   <p className="mt-5 font-display text-xl font-semibold">Student or parent?</p>
-                  <p className="mt-2 text-sm leading-relaxed text-white/65">
+                  <p className="mt-2 text-sm leading-relaxed text-slate-ink">
                     You don&apos;t need a demo. Jump into Jobbit and start exploring careers today.
                   </p>
                   <ButtonLink href={JOBBIT_APP_URL} variant="lime" size="sm" icon="external" className="mt-5">

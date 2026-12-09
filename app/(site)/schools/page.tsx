@@ -93,7 +93,7 @@ export default function SchoolsPage() {
             <ButtonLink href={DEMO_HREF} variant="lime" size="lg">
               Request a School Demo
             </ButtonLink>
-            <ButtonLink href="/how-it-works" variant="outline-light" size="lg">
+            <ButtonLink href="/how-it-works" variant="outline-dark" size="lg">
               How it works
             </ButtonLink>
           </>
@@ -108,7 +108,7 @@ export default function SchoolsPage() {
               "Personal career action plans",
               "Connections to employers and local programs",
             ]}
-            footer={<p className="text-sm text-white/55">Built for high school and out of school youth.</p>}
+            footer={<p className="text-sm text-slate-ink">Built for high school and out of school youth.</p>}
           />
         }
       />

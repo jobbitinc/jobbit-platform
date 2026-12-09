@@ -66,7 +66,7 @@ export default function PartnersPage() {
             <ButtonLink href={PARTNER_HREF} variant="lime" size="lg">
               Partner With Jobbit
             </ButtonLink>
-            <ButtonLink href="/contact?type=funder&intent=partnership" variant="outline-light" size="lg">
+            <ButtonLink href="/contact?type=funder&intent=partnership" variant="outline-dark" size="lg">
               Funders & sponsors
             </ButtonLink>
           </>
