@@ -57,7 +57,7 @@ export default function AboutPage() {
             <ButtonLink href="/contact?intent=partnership" variant="lime" size="lg">
               Partner With Jobbit
             </ButtonLink>
-            <ButtonLink href="/team" variant="outline-light" size="lg">
+            <ButtonLink href="/team" variant="outline-dark" size="lg">
               Meet the team
             </ButtonLink>
           </>
@@ -80,12 +80,12 @@ export default function AboutPage() {
               </div>
             </Reveal>
             <Reveal delay={0.08}>
-              <div className="relative h-full overflow-hidden rounded-[2rem] bg-ink p-9 text-white sm:p-12">
+              <div className="relative h-full overflow-hidden rounded-[2rem] bg-white p-9 text-ink sm:p-12">
                 <div className="site-glow absolute -right-10 -top-10 h-56 w-56 rounded-full bg-electric/60" aria-hidden />
-                <span className="relative inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-white/10 text-lime">
+                <span className="relative inline-flex h-12 w-12 items-center justify-center rounded-2xl bg-line text-lime-deep">
                   <Lightbulb />
                 </span>
-                <p className="relative mt-8 font-mono-ui text-xs uppercase tracking-[0.16em] text-white/50">Our vision</p>
+                <p className="relative mt-8 font-mono-ui text-xs uppercase tracking-[0.16em] text-slate-ink">Our vision</p>
                 <p className="relative mt-3 font-display text-2xl font-bold leading-snug tracking-tight sm:text-3xl">
                   A world where every student graduates knowing where they&apos;re headed, and how to get there.
                 </p>

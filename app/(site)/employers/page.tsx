@@ -81,7 +81,7 @@ export default function EmployersPage() {
             <ButtonLink href={PARTNER_HREF} variant="lime" size="lg">
               Become a Jobbit Employer Partner
             </ButtonLink>
-            <ButtonLink href="/how-it-works" variant="outline-light" size="lg">
+            <ButtonLink href="/how-it-works" variant="outline-dark" size="lg">
               How it works
             </ButtonLink>
           </>
@@ -118,12 +118,12 @@ export default function EmployersPage() {
         </Container>
       </section>
 
-      <section className="relative overflow-hidden bg-ink py-20 text-white sm:py-28">
-        <div className="site-grid-bg absolute inset-0" aria-hidden />
+      <section className="relative overflow-hidden bg-white py-20 text-ink sm:py-28">
+        <div className="site-grid-bg-light absolute inset-0" aria-hidden />
         <div className="site-glow absolute -right-20 top-0 h-96 w-96 rounded-full bg-violet/50" aria-hidden />
         <Container className="relative">
           <SectionHeading
-            tone="dark"
+            tone="light"
             align="center"
             eyebrow="Ways to partner"
             title="Choose the level of involvement that fits your goals."
@@ -133,7 +133,7 @@ export default function EmployersPage() {
               <Reveal key={t.name} delay={i * 0.08}>
                 <div
                   className={`relative h-full rounded-3xl p-8 ${
-                    t.featured ? "bg-lime text-ink" : "border border-white/10 bg-white/[0.04]"
+                    t.featured ? "bg-lime text-ink" : "border border-line bg-mist"
                   }`}
                 >
                   {t.featured ? (
@@ -149,17 +149,17 @@ export default function EmployersPage() {
                     <t.icon size={22} />
                   </span>
                   <h3 className="mt-6 font-display text-2xl font-semibold">{t.name}</h3>
-                  <p className={`mt-2 text-[15px] leading-relaxed ${t.featured ? "text-ink/75" : "text-white/65"}`}>
+                  <p className={`mt-2 text-[15px] leading-relaxed ${t.featured ? "text-ink/75" : "text-slate-ink"}`}>
                     {t.text}
                   </p>
                   <div className="mt-6">
-                    <CheckList items={t.items} tone={t.featured ? "lime" : "dark"} />
+                    <CheckList items={t.items} tone={t.featured ? "lime" : "light"} />
                   </div>
                 </div>
               </Reveal>
             ))}
           </div>
-          <p className="mt-10 text-center text-sm text-white/55">
+          <p className="mt-10 text-center text-sm text-slate-ink">
             Every partnership is tailored. Tell us your goals and we&apos;ll recommend the right fit.
           </p>
         </Container>

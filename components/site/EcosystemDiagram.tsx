@@ -88,7 +88,7 @@ export function EcosystemDiagram({ tone = "light" }: { tone?: "light" | "dark" }
       </div>
 
       <div className="mt-6 lg:mt-0">
-        <div className="relative overflow-hidden rounded-3xl bg-ink p-6 text-white sm:p-8">
+        <div className="relative overflow-hidden rounded-3xl bg-white p-6 text-ink sm:p-8">
           <div className="site-glow absolute -right-10 -top-10 h-48 w-48 rounded-full bg-lime/40" aria-hidden />
           <div className="relative flex flex-col gap-5 lg:flex-row lg:items-center lg:justify-between">
             <div className="flex items-center gap-4">
@@ -97,12 +97,12 @@ export function EcosystemDiagram({ tone = "light" }: { tone?: "light" | "dark" }
               </span>
               <div>
                 <p className="font-display text-xl font-semibold">Jobbit AI Platform</p>
-                <p className="text-sm text-white/60">The connective layer between talent and opportunity</p>
+                <p className="text-sm text-slate-ink">The connective layer between talent and opportunity</p>
               </div>
             </div>
             <ul className="flex flex-wrap gap-2">
               {coreCapabilities.map((c) => (
-                <li key={c} className="rounded-full border border-white/15 bg-white/5 px-3.5 py-1.5 text-sm text-white/80">
+                <li key={c} className="rounded-full border border-line bg-line px-3.5 py-1.5 text-sm text-slate-ink">
                   {c}
                 </li>
               ))}

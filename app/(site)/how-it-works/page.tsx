@@ -109,7 +109,7 @@ export default function HowItWorksPage() {
             <ButtonLink href="/contact?intent=demo" variant="lime" size="lg">
               Request a Demo
             </ButtonLink>
-            <ButtonLink href={JOBBIT_APP_URL} variant="outline-light" size="lg" icon="external">
+            <ButtonLink href={JOBBIT_APP_URL} variant="outline-dark" size="lg" icon="external">
               Explore Jobbit
             </ButtonLink>
           </>
@@ -160,30 +160,30 @@ export default function HowItWorksPage() {
         </Container>
       </section>
 
-      <section className="relative overflow-hidden bg-ink py-20 text-white sm:py-28">
-        <div className="site-grid-bg absolute inset-0" aria-hidden />
+      <section className="relative overflow-hidden bg-white py-20 text-ink sm:py-28">
+        <div className="site-grid-bg-light absolute inset-0" aria-hidden />
         <Container className="relative">
           <SectionHeading
-            tone="dark"
+            tone="light"
             eyebrow="Everyone has a role"
             title="What partners contribute, and what they get back."
           />
           <div className="mt-14 grid gap-5 lg:grid-cols-3">
             {roles.map((r, i) => (
               <Reveal key={r.who} delay={i * 0.08}>
-                <div className="h-full rounded-3xl border border-white/10 bg-white/[0.04] p-7">
+                <div className="h-full rounded-3xl border border-line bg-mist p-7">
                   <span className={`inline-flex h-12 w-12 items-center justify-center rounded-2xl ${r.color}`}>
                     <r.icon size={22} />
                   </span>
                   <h3 className="mt-6 font-display text-xl font-semibold">{r.who}</h3>
                   <dl className="mt-5 space-y-4">
                     <div>
-                      <dt className="font-mono-ui text-[11px] uppercase tracking-[0.16em] text-white/45">Their role</dt>
-                      <dd className="mt-1 text-[15px] leading-relaxed text-white/75">{r.does}</dd>
+                      <dt className="font-mono-ui text-[11px] uppercase tracking-[0.16em] text-slate-ink">Their role</dt>
+                      <dd className="mt-1 text-[15px] leading-relaxed text-slate-ink">{r.does}</dd>
                     </div>
                     <div>
-                      <dt className="font-mono-ui text-[11px] uppercase tracking-[0.16em] text-lime">What they gain</dt>
-                      <dd className="mt-1 text-[15px] leading-relaxed text-white/75">{r.gets}</dd>
+                      <dt className="font-mono-ui text-[11px] uppercase tracking-[0.16em] text-lime-deep">What they gain</dt>
+                      <dd className="mt-1 text-[15px] leading-relaxed text-slate-ink">{r.gets}</dd>
                     </div>
                   </dl>
                 </div>
